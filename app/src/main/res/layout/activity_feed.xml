@@ -1,0 +1,34 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FeedActivity">
+
+    <!-- Adicione este Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar_feed"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        android:theme="?attr/actionBarTheme"
+        app:title="Feed"
+        app:titleTextColor="@android:color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Seu conteúdo existente (botões, etc.) deve ficar abaixo do Toolbar -->
+    <Button
+        android:id="@+id/btnCriarReceita"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Criar Receita"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_feed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <!-- Resto do seu layout... -->
+
+</androidx.constraintlayout.widget.ConstraintLayout>
